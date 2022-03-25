@@ -5,6 +5,11 @@ In system analyst my role is to make the designing of the system and analyse sys
 List of task:UI diagram, Use Case diagram, UML diagram (wireframes for website).
 
 weekly Progress:
+13/02/22: I have created GitHub repository.
+
+23/02/22: tried Created MVC project
+
+24/03/22: Started working with group.
 
 
 
