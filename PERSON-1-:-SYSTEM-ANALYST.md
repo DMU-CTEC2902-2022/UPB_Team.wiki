@@ -1,8 +1,12 @@
 Name: Patel Hasiba
-Role:System Analyst
-List of task:UI diagram, Use Case diagram, UML diagram (wireframes for website), designing of website, keeping the website clean, make sure website is good and presentable. 
+Role:System Analyst 
+In system analyst my role is to make the designing of the system and analyse system by keeping system clean and  make sure that web application and information of the project is good and presentable, modelling, and also assigning new issues to the developer. moreover, my role is a coordinator role so it is a mixture of project manager and system analyst 
+
+List of task:UI diagram, Use Case diagram, UML diagram (wireframes for website).
 
 weekly Progress:
+
+
 
 DOCUMENTATIONS:
 USECASE:
